@@ -279,65 +279,61 @@ section{padding:35px 5%}
   }
     }
   
-/* NAIVORA STUDIO - PREMIUM ORDER FORM */
 
-.order-form input,
-.order-form select,
-.order-form textarea {
+/* NAIVORA PREMIUM ORDER FORM */
+
+#order input:not([type="hidden"]),
+#order select,
+#order textarea {
   width: 100%;
   box-sizing: border-box;
+  display: block;
   background: #11100d;
   color: #f5eee0;
-  border: 1px solid #a98745;
+  border: 1px solid #b89550;
   border-radius: 8px;
   padding: 16px 18px;
-  margin: 10px 0;
+  margin: 12px 0;
   font-size: 16px;
   font-family: inherit;
   outline: none;
   transition: 0.3s ease;
 }
 
-.order-form input::placeholder,
-.order-form textarea::placeholder {
-  color: #a9a39a;
+#order input::placeholder,
+#order textarea::placeholder {
+  color: #aaa092;
 }
 
-.order-form input:focus,
-.order-form select:focus,
-.order-form textarea:focus {
-  border-color: #e0b85c;
-  box-shadow: 0 0 12px rgba(218, 177, 92, 0.22);
+#order input:focus,
+#order select:focus,
+#order textarea:focus {
+  border-color: #e5bd68;
+  box-shadow: 0 0 14px rgba(218,177,92,0.25);
 }
 
-.order-form select {
-  color: #e0b85c;
-  cursor: pointer;
+#order select {
+  color: #e5bd68;
 }
 
-.order-form textarea {
+#order textarea {
   min-height: 140px;
   resize: vertical;
 }
 
-.order-form button {
+#order button {
   width: 100%;
   max-width: 320px;
   padding: 17px;
-  background: linear-gradient(135deg, #e5c078, #c99b48);
+  background: linear-gradient(135deg,#e5c078,#c99b48);
   color: #17120a;
   border: 1px solid #e8c77f;
   border-radius: 8px;
   font-size: 17px;
   letter-spacing: 1px;
-  font-weight: 600;
   cursor: pointer;
-  margin-top: 15px;
 }
-
-.order-form button:hover {
-  box-shadow: 0 0 20px rgba(218, 177, 92, 0.3);
-}
+  
   
 </style>
 </head>
