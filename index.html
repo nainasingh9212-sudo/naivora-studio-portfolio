@@ -48,7 +48,7 @@ header{padding:15px 4%;flex-direction:column;gap:12px}
 .logo{font-size:19px}
 nav{gap:13px;flex-wrap:wrap;justify-content:center}
 nav a{font-size:11px}
-.hero{min-height:500px;padding:70px 5%}
+.hero{min-height:420px;padding:30px 5%}
 section{padding:35px 5%}
 .cards{grid-template-columns:1fr}
 .portfolio-grid{grid-template-columns:1fr}
@@ -65,10 +65,10 @@ section{padding:35px 5%}
   bottom:0;
   left:50%;
   transform:translateX(-50%);
-  width:120px;
+  width:85px;
   height:2px;
   background:linear-gradient(90deg,transparent,#d6ad60,transparent);
-  box-shadow:0 0 15px rgba(214,173,96,0.6);
+  box-shadow:0 0 5px rgba(214,173,96,0.35);
 }
   .heading h2{
   position:relative;
@@ -114,6 +114,15 @@ section{padding:35px 5%}
   border-radius:30px;
   background:rgba(214,173,96,0.06);
 }
+  .heading::before{
+  content:"";
+  display:block;
+  width:120px;
+  height:2px;
+  margin:0 auto 35px;
+  background:linear-gradient(90deg,transparent,#d6ad60,transparent);
+  box-shadow:0 0 12px rgba(214,173,96,0.55);
+  }
 </style>
 </head>
 <body>
