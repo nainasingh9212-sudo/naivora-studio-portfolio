@@ -324,6 +324,9 @@ style="width:190px; max-width:100%; height:auto; object-fit:contain; display:blo
 
 <!-- ORDER NOW SECTION -->
 <section id="order">
+  <input type="hidden" name="_subject" value="New Order - NAIVORA STUDIO">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
 
   <div class="heading">
     <small>LET'S WORK TOGETHER</small>
@@ -331,13 +334,13 @@ style="width:190px; max-width:100%; height:auto; object-fit:contain; display:blo
     <p>Tell us about your creative project.</p>
   </div>
 
-  <form id="orderForm" class="order-form">
+  
 
-    <input type="text" placeholder="Your Full Name" required>
+    <input type="text" name="customer_name" placeholder="Your Full Name" required>
 
-    <input type="email" placeholder="Your Email Address" required>
+    <input type="email" name="customer_email" placeholder="Your Email Address" required>
 
-    <select required>
+    <select name="service" required>
       <option value="">Choose Your Service</option>
       <option>Logo Design</option>
       <option>Social Media Design</option>
@@ -348,14 +351,15 @@ style="width:190px; max-width:100%; height:auto; object-fit:contain; display:blo
     </select>
 
     <select required>
-      <option value="">Select Your Budget</option>
+      <select name="budget" required>
+  <option value="">Select Your Budget</option>
       <option>Under $50</option>
       <option>$50 - $100</option>
       <option>$100 - $250</option>
       <option>$250+</option>
     </select>
 
-    <textarea placeholder="Describe Your Project..." required></textarea>
+    <textarea name="project_details" placeholder="Describe Your Project..." required></textarea>
 
     <button type="submit" class="btn primary">
       Submit Order
