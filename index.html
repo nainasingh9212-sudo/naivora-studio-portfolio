@@ -736,9 +736,10 @@ orderForm.addEventListener("submit", async function(e) {
     const data = await response.json();
 
     if (String(data.success) === "true") {
-      message.style.color = "green";
-      message.textContent = "Your order has been submitted successfully!";
-      orderForm.reset();
+  message.style.color = "#d4af37";
+  message.textContent = "Thank you for choosing NAIVORA STUDIO! Your project enquiry has been received. We'll contact you soon.";
+  orderForm.reset();
+    
     } else {
       message.style.color = "red";
       message.textContent = data.message || "Order failed. Please try again.";
