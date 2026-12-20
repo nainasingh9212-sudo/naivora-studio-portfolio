@@ -713,43 +713,14 @@ hello.naivorastudio@gmail.com<br><br>
   <script>
 const orderForm = document.getElementById("orderForm");
 
-orderForm.addEventListener("submit", async function(e) {
-  e.preventDefault();
-
+orderForm.addEventListener("submit", function() {
   const message = document.getElementById("orderMessage");
   const button = orderForm.querySelector('button[type="submit"]');
 
   message.style.color = "#d4af37";
   message.textContent = "Submitting your order...";
   button.disabled = true;
-
-  try {
-    const response = await fetch(orderForm.action, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json"
-      },
-      body: JSON.stringify(Object.fromEntries(new FormData(orderForm)))
-    });
-
-    const data = await response.json();
-
-    if (String(data.success) === "true") {
-  message.style.color = "#d4af37";
-  message.textContent = "Thank you for choosing NAIVORA STUDIO! Your project enquiry has been received. We'll contact you soon.";
-  orderForm.reset();
-    
-    } else {
-      message.style.color = "red";
-      message.textContent = data.message || "Order failed. Please try again.";
-    }
-  } catch (error) {
-    message.style.color = "red";
-    message.textContent = "Network error. Please try again.";
-  } finally {
-    button.disabled = false;
-  }
+});
 });
   </script>
 </body>
