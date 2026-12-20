@@ -560,6 +560,47 @@ VISUALS THAT MAKE BRANDS SHINE<br>
 hello.naivorastudio@gmail.com<br><br>
 © 2026 NAIVORA STUDIO. All Rights Reserved.
 </footer>
+  <script>
+const orderForm = document.getElementById("orderForm");
+
+orderForm.addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const message = document.getElementById("orderMessage");
+  const button = orderForm.querySelector('button[type="submit"]');
+
+  message.style.color = "#d4af37";
+  message.textContent = "Submitting your order...";
+  button.disabled = true;
+
+  try {
+    const response = await fetch(orderForm.action, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify(Object.fromEntries(new FormData(orderForm)))
+    });
+
+    const data = await response.json();
+
+    if (String(data.success) === "true") {
+      message.style.color = "green";
+      message.textContent = "Your order has been submitted successfully!";
+      orderForm.reset();
+    } else {
+      message.style.color = "red";
+      message.textContent = data.message || "Order failed. Please try again.";
+    }
+  } catch (error) {
+    message.style.color = "red";
+    message.textContent = "Network error. Please try again.";
+  } finally {
+    button.disabled = false;
+  }
+});
+  </script>
 </body>
 </html>
 
