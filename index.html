@@ -422,7 +422,60 @@ section{padding:35px 5%}
   color: #c5bcae;
   line-height: 1.8;
 }
-  
+  /* NAIVORA PREMIUM ORDER FORM LAYOUT */
+
+#order .heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#order .heading::before {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 2px;
+  margin: 0 auto 25px;
+  background: linear-gradient(90deg, transparent, #d6ad60, transparent);
+  box-shadow: 0 0 12px rgba(214,173,96,0.65);
+}
+
+#order .order-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 35px;
+  background: linear-gradient(145deg, #19160f, #0b0a08);
+  border: 1px solid #d6ad60;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(214,173,96,0.16);
+}
+
+#order .order-form .heading,
+#order .order-form textarea,
+#order .order-form #orderMessage,
+#order .order-form button {
+  grid-column: 1 / -1;
+}
+
+#order .order-form input,
+#order .order-form select,
+#order .order-form textarea {
+  margin: 0;
+  min-width: 0;
+}
+
+#order .order-form button {
+  justify-self: center;
+}
+
+@media(max-width:600px) {
+  #order .order-form {
+    grid-template-columns: 1fr;
+    padding: 22px 16px;
+  }
+}
 </style>
 </head>
 <body>
