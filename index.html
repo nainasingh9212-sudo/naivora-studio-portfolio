@@ -476,6 +476,23 @@ section{padding:35px 5%}
     padding: 22px 16px;
   }
 }
+  #naivora-gallery h2 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+}
+
+#naivora-gallery h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 55px;
+  height: 2px;
+  background: #d6ad60;
+  box-shadow: 0 0 10px rgba(214,173,96,0.6);
+}
 </style>
 </head>
 <body>
